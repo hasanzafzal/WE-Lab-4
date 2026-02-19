@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+header {
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+aside {
+    float: left;
+    width: 30%;
+    background-color: #d98fd6; 
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+article {
+    float: left;
+    width: 70%;
+    background-color: #e79a9a; 
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+footer {
+    clear: both;
+    padding: 20px;
+}
